@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>my personal website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>my digital face</h1>
+    <header>
+        <nav class="navigation bar">
+            <a href="#home" class="logo">navigation</a>
+            <button class="menu-toggle"
+            id="menu-toggle"
+            aria-label="open navigation menu" aria-expanded="false">
+            ☰</button>
+            <ul class="navigation" id="nav-links">
+                <li><a href="#home">home</a></li>
+                <li><a href="#about">about me</a></li>
+                <li><a href="#skills">my skills</a></li>
+                 <li><a href="#gallery">my gallery</a></li>
+                 <li><a href="#contact">contact me</a></li>
+
+            </ul>
+        </nav>
+    </header>
+    <section id = "home" class = "beginning">
+        <div class ="home-content">
+            <p class="intro">hiii welcome to my world💕</p>
+         <h1>I am <span> Rediet Kassa</span> 
+            </h1>
+            <h2>an up coming software engineer and digital marketer</h2>
+            <div class="home-buttons">
+                <a href="#about" class="explore-btn">about me</a>
+                <a href="#skills" class="explore-btn">things i've work with</a>
+                <a href="#gallery" class="explore-btn">explore my gallery</a>
+                <a href="#contact" class="explore-btn">contact me</a>
+            </div>
+    </section>
+    <section id ="about" class ="about section">
+        <div class="about-content">
+            <p class ="about-label"> get to know me</p>
+            <h2> about<span>me</span></h2>
+            <p class ="about-text">
+                am a software engineering student....i am currently a third year software engineering student and a passionate digital marketer.
+            this is my personal space where i showcase my journy 
+            </p>
+            <a href = "#contact" class ="about btn"> get in touch</a>
+        </div>
+    </section>
+   <section id="skills" class="skills-section">
+    <div class="skills-container">
+        <p class="skills-label">What I bring</p>
+        <h2>My <span>Skills</span></h2>
+        <p class="skills-intro">
+            Here are some of the things I'm working on
+            and love to work with.
+        </p>
+    </div>
+    <div class="skills-grid">
+        <div class="skill-card">
+            <h3>HTML and CSS</h3>
+            <p>Designing beautiful web pages with HTML and CSS.</p>
+        </div>
+        <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Learning to make websites interactive.</p>
+        </div>
+    </div>
+        <div class="skill-card">
+            <h3>Digital marketing</h3>
+            <p>working as a digital marketer in the agency that i found with my friends.</p>
+        </div>
+    </div>
+</section>
+    <section id="gallery" class="gallery-section">
+        <div class="gallery-container">
+            <p class="gallery-label">my creative space</p>
+            <h2>my<span>gallery</span></h2>
+            <p class="gallery-intro">a collection of my favourite pictures some that i took some that i found and happen to like.</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="photo_2026-12-15_21-27-47.jpg" alt="my favourite painting">
+                    <div class="gallert-overlay">
+                        <h3> MY pictures</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="photo_2026-12-15_21-35-17.jpg" alt="my creativity">
+                    <div class="gallery-item">
+                        <img src="mmmm.jpg" alt="third image">
+                        <h3>my interest</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="ggg.jpg" alt="my fourth image">
+                    <div class="gallert-overlay">
+                        <h3>my moments</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <p class="contact-label">let's connect</p>
+            <h2>contact<span>me</span></h2>
+            <p class="contact-intro"> anything you wanna say? i would love to hear it.</p>
+            <div class="contacr-info">
+                <p>
+                    <strong>Email</strong>
+                    <a href="mailto: redietkassa21@gmail.com">redietkassa21@gmail.com</a>
+                </p>
+                <p>
+                    <strong>instagram:</strong>
+                    <a href="https://www.instagram.com/rebel121211?bqrl=MWFpZXB4M21yeG1scw==">@rebel121211</a>
+                </p>
+            </div>
+            <form class="contact-form" id="contact-form">
+                <div class="form group">
+                    <label for="name">enter your name</label>
+                    <input type="text" id="name" placeholder="enter your name" required>       
+                </div>
+                <div class="form group">
+                    <label for="Email">your Email</label>
+                    <input type="email" id="email" placeholder="Enter your email" required> 
+                               </div>
+                               <div class="form-group">
+                                <label for="message" >your message</label>
+                                <textarea id="message" rows="4" placeholder="lmk what is on your mind.." required></textarea> 
+                                                         </div>
+              <button type="submit" class="contact-btn">send message</button>                                           <p id="form-status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <h2>my digital face</h2>
+                <p>learning and growing everyday.</p>
+            </div>
+            <div class="footer-links">
+                <h3>quick links</h3>
+                <ul>
+                    <li>
+                        <a href="#home">home</a>
+                    </li>
+                    <li>
+                        <a href="#about">about me</a>
+                    </li>
+                    <li>
+                        <a href="#skills">skills</a>
+                    </li>
+                    <li>
+                        <a href="#gallery">my gallery</a>
+                    </li>
+                    <li>
+                        <a href="#contact">contact me</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h3>you can find me on</h3>
+                <a href="https://www.linkedin.com/in/rediet-k-3473303a9">linkdIn</a>
+                <a href="https://www.instagram.com/rebel121211?jplx=MWFpZXB4M21yeG1scw==">instagram</a>
+                <a href="redietkassa-rgb">github</a>
+            </div>
+        </div>
+        <div class="footer-bottoom">
+            <p>
+                &copy; my website. all rights resrved.
+            </p>
+        </div>
+    </footer>
+    <button id="back-to-top">^</button>
+    <script src="script.js"></script>
+</body>
+</html>
