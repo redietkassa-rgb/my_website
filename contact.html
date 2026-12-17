@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contacts</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body class="contact-page">
+       <header>
+        <nav class="navigation-bar">
+            <a href="#home" class="logo">navigation</a>
+            <button class="menu-toggle"
+            id="menu-toggle"
+            aria-label="open navigation menu" aria-expanded="false">
+            ☰</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">home</a></li>
+                <li><a href="about.html">about me</a></li>
+                <li><a href="skills.html">my skills</a></li>
+                 <li><a href="gallery.html">my gallery</a></li>
+                 <li><a href="contact.html">contact me</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <div class="contact-details">
+            <p class="contact-label">let's connect</p>
+            <h2>contact<span>me</span></h2>
+            <p class="contact-intro"> anything you wanna say? i would love to hear it.</p>
+            <div class="contact-info">
+                <p>
+                    <strong>Email</strong>
+                    <a href="mailto: redietkassa21@gmail.com">redietkassa21@gmail.com</a>
+                </p>
+            </div>
+         </div>
+            <form class="contact-form" id="contact-form">
+                <div class="form group">
+                    <label for="name">enter your name</label>
+                    <input type="text" id="name" placeholder="enter your name" required>       
+                </div>
+                <div class="form group">
+                    <label for="Email">your Email</label>
+                    <input type="email" id="email" placeholder="Enter your email" required> 
+                               </div>
+                               <div class="form-group">
+                                <label for="message" >your message</label>
+                                <textarea id="message" rows="4" placeholder="lmk what is on your mind.." required></textarea> 
+                                                         </div>
+              <button type="submit" class="contact-btn">send message</button>                                           <p id="form-status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+      <script src="script.js"></script>
+</body>
+</html>

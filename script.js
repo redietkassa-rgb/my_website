@@ -1,33 +1,58 @@
+
+
+
+
 const menuToggle = document.getElementById("menu-toggle");
 const navLinks = document.getElementById("nav-links");
-menuToggle.addEventListener("click", function() {
 
-    navLinks.classList.toggle("active");
-    const isOpen = navLinks.classList.contains("active");
+if (menuToggle && navLinks) {
+    menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("active");
+    });
+}
 
-    menuToggle.setAttribute("aria-expanded", isOpen);
-    menuToggle.textContent = isOpen ? "✕" : "☰";
 
-});
-const navItems = navLinks.querySelectorAll("a");
+const welcomePopup = document.getElementById("welcome-popup");
+const welcomeClose = document.getElementById("welcome-close");
+const welcomeEnter = document.getElementById("welcome-enter");
 
-navItems.forEach(function(link) {
+if (welcomePopup) {
+    setTimeout(function () {
+        welcomePopup.classList.add("show");
+    }, 500);
+}
 
-    link.addEventListener("click", function() {
+if (welcomeClose) {
+    welcomeClose.addEventListener("click", function () {
+        welcomePopup.classList.remove("show");
+    });
+}
 
-        navLinks.classList.remove("active");
+if (welcomeEnter) {
+    welcomeEnter.addEventListener("click", function () {
+        welcomePopup.classList.remove("show");
+    });
+}
 
-        menuToggle.setAttribute("aria-expanded", "false");
 
-        menuToggle.textContent = "☰";
+const galleryImages = document.querySelectorAll(".gallery-item img");
+const imageViewer = document.getElementById("image-viewer");
+const viewerImage = document.getElementById("viewer-image");
+const viewerClose = document.getElementById("viewer-close");
+
+galleryImages.forEach(function(image) {
+    image.addEventListener("click", function() {
+        viewerImage.src = image.src;
+        imageViewer.classList.add("active");
     });
 });
-const contactForm = document.getElementById("contact-form");
-const formStatus = document.getElementById("form-status");
-contactForm.addEventListener("submit", function(event) {
-    event.preventDefault();
-    const name = document.getElementById("name").value.trim();
-    formStatus.textContent = `Thank you, ${name}! Your message is ready.`;
-    contactForm.reset();
 
+viewerClose.addEventListener("click", function() {
+    imageViewer.classList.remove("active");
+});
+
+imageViewer.addEventListener("click", function(event) {
+    if (event.target === imageViewer) {
+        imageViewer.classList.remove("active");
+    }
 });
